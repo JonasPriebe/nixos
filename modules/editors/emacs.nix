@@ -12,6 +12,7 @@ let
       epkgs: with epkgs; [
         pdf-tools
         org-pdftools
+        ghostel
       ]
     )
   );

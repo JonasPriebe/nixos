@@ -41,6 +41,7 @@
     modules.agenix
     modules.terminal.ghostty
     modules.mounts.unraid
+    # modules.private.ms
   ];
 
   # Bootloader.
