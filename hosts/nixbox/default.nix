@@ -15,6 +15,7 @@
     modules.system.fonts
     modules.system.hardware.audio
     modules.system.hardware.gpu.amd
+    modules.system.hardware.sleep
     modules.system.security
     modules.system.settings.nix
     modules.system.settings.locale
@@ -40,6 +41,7 @@
 
     modules.agenix
     modules.terminal.ghostty
+    modules.terminal.claude
     modules.mounts.unraid
     # modules.private.ms
   ];

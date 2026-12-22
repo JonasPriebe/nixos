@@ -57,6 +57,7 @@
               nixpkgs.config.allowUnfreePredicate =
                 pkg:
                 builtins.elem (lib.getName pkg) [
+                  "claude-code"
                   "idea"
                   "steam"
                   "steam-unwrapped"
